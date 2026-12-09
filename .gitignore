@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+.env.*
+
+#Frontend
+node_modules/
+frontend/dist
+
+desktop.ini
+Thumbs.db
+.DS_store
+.vscode/
